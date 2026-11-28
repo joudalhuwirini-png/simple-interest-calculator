@@ -1,22 +1,22 @@
-# Contributor Code of Conduct
+# Code of Conduct
 
 ## Our Pledge
-We pledge to make participation welcoming, respectful, and free from harassment for everyone.
+We pledge to foster a welcoming, inclusive, harassment-free community.
 
 ## Our Standards
-Use inclusive language, respect different viewpoints, accept constructive feedback, and prioritize community well-being. Harassment, discrimination, personal attacks, and sharing private information without consent are unacceptable.
+Treat others with respect, accept constructive feedback, and avoid harassment or discriminatory behavior.
 
 ## Enforcement Responsibilities
-Maintainers are responsible for clarifying standards and taking fair corrective action.
+Project maintainers are responsible for clarifying and enforcing these standards fairly.
 
 ## Scope
-This code applies in project spaces and when representing the project publicly.
+This code applies to project spaces and public representation of the project.
 
 ## Enforcement
-Report unacceptable behavior privately to the project maintainers. Reports will be reviewed promptly and treated confidentially where possible.
+Report unacceptable behavior privately to project maintainers. Reports will be reviewed confidentially.
 
 ## Enforcement Guidelines
-Depending on severity, responses may include correction, warning, temporary suspension, or permanent removal from project participation.
+Depending on severity, violations may result in correction, warning, temporary ban, or permanent ban.
 
 ## Attribution
-Inspired by the Contributor Covenant, https://www.contributor-covenant.org/version/2/1/code_of_conduct/.
+This code is inspired by the Contributor Covenant, version 2.1 (https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
